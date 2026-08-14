@@ -1,0 +1,1476 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FitAura — 30 Days to a Healthier You</title>
+    <meta
+      name="description"
+      content="FitAura is a simple 30-day fitness and wellness program designed to help people build healthier nutrition, movement and daily habits."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="FitAura — 30 Days to a Healthier You" />
+    <meta
+      property="og:description"
+      content="FitAura is a simple 30-day fitness and wellness program designed to help people build healthier nutrition, movement and daily habits."
+    />
+    <meta
+      property="og:image"
+      content="https://fitaura.vercel.app/images/og-image.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="FitAura — 30 Days to a Healthier You"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fitaura.vercel.app/" />
+    <meta property="og:site_name" content="FitAura" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FitAura — 30 Days to a Healthier You" />
+    <meta
+      name="twitter:description"
+      content="FitAura is a simple 30-day fitness and wellness program designed to help people build healthier nutrition, movement and daily habits."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fitaura.vercel.app/images/og-image.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="FitAura — 30 Days to a Healthier You"
+    />
+    <meta
+      name="description"
+      content="FitAura is a simple 30-day fitness and wellness program designed to help people build healthier nutrition, movement and daily habits."
+    />
+
+    <link rel="canonical" href="https://fitaura.vercel.app/" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script id="tailwind-config" src="js/main.js" defer></script>
+  </head>
+  <body class="text-on-background antialiased overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav
+      class="docked full-width top-0 sticky bg-surface/80 dark:bg-surface/80 backdrop-blur-xl shadow-sm z-50"
+    >
+      <div
+        class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-7xl mx-auto z-50"
+      >
+        <div
+          class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed cursor-pointer"
+        >
+          FitAura
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:opacity-80 transition-all duration-300"
+            href="#how-it-works"
+            >How It Works</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:opacity-80 transition-all duration-300"
+            href="#benefits"
+            >Benefits</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:opacity-80 transition-all duration-300"
+            href="#results"
+            >Results</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:opacity-80 transition-all duration-300"
+            href="#reviews"
+            >Reviews</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:opacity-80 transition-all duration-300"
+            href="#pricing"
+            >Pricing</a
+          >
+        </div>
+        <button
+          class="bg-primary-container text-white px-6 py-3 rounded-full font-label-sm text-label-sm font-semibold btn-spring hidden md:block hover:opacity-90 scroll-to-pricing"
+        >
+          Start Your 30-Day Journey
+        </button>
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-toggle"
+          class="md:hidden text-on-surface"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation"
+        >
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </nav>
+    <!-- Mobile menu (hidden on desktop) -->
+    <div
+      id="mobile-menu"
+      class="md:hidden px-margin-mobile pb-4 hidden"
+      aria-hidden="true"
+    >
+      <div class="flex flex-col gap-4 mt-2 bg-surface p-4 rounded-lg">
+        <a href="#how-it-works" class="py-2">How It Works</a>
+        <a href="#benefits" class="py-2">Benefits</a>
+        <a href="#results" class="py-2">Results</a>
+        <a href="#reviews" class="py-2">Reviews</a>
+        <a href="#pricing" class="py-2">Pricing</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <section
+      class="relative pt-24 pb-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-gutter min-h-[90vh]"
+    >
+      <div class="w-full md:w-1/2 flex flex-col items-start reveal-up active">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low mb-6"
+        >
+          <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+          <span class="font-label-sm text-label-sm text-on-surface-variant"
+            >A Smarter 30-Day Wellness Journey</span
+          >
+        </div>
+        <h1
+          class="font-display-hero text-display-hero md:text-[72px] leading-tight text-on-background mb-6"
+        >
+          Lose Weight.<br />Build Better Habits.<br />Feel Better.
+        </h1>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg"
+        >
+          Stop guessing. Start building a sustainable routine with personalized
+          guidance, simple nutrition, and daily support.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+          <button
+            class="bg-primary-container text-white px-8 py-4 rounded-full font-label-sm text-label-sm font-semibold btn-spring w-full sm:w-auto flex justify-center items-center gap-2 hover:opacity-90 scroll-to-pricing"
+          >
+            Start Your 30-Day Journey
+            <span class="material-symbols-outlined text-[18px]"
+              >arrow_forward</span
+            >
+          </button>
+        </div>
+      </div>
+      <div
+        class="w-full md:w-1/2 relative mt-12 md:mt-0 reveal-up stagger-1 active"
+      >
+        <div
+          class="relative w-full aspect-[4/5] rounded-[32px] overflow-hidden"
+        >
+          <!-- TODO: Replace Stitch image URL with local production asset -->
+          <img
+            class="w-full h-full object-cover"
+            data-alt="A portrait of a confident woman smiling in a modern minimalist home setting"
+            src="images/hero-image.jpg"
+          />
+        </div>
+        <!-- Floating Card 1 -->
+        <div
+          class="absolute -left-8 top-1/4 glass-card p-4 rounded-2xl ambient-shadow flex items-center gap-4 reveal-up stagger-2 active"
+        >
+          <div
+            class="w-12 h-12 rounded-full border-4 border-primary-container flex items-center justify-center"
+          >
+            <span class="font-label-caps text-label-caps font-bold">18</span>
+          </div>
+          <div>
+            <p
+              class="font-label-sm text-label-sm font-semibold text-on-surface"
+            >
+              Day 18 / 30
+            </p>
+            <p class="font-label-caps text-label-caps text-on-surface-variant">
+              72% Journey Complete
+            </p>
+          </div>
+        </div>
+        <!-- Floating Card 2 -->
+        <div
+          class="absolute -right-4 bottom-1/4 glass-card p-5 rounded-2xl ambient-shadow reveal-up stagger-3 active"
+        >
+          <p
+            class="font-label-sm text-label-sm font-semibold text-on-surface mb-3"
+          >
+            Daily Goal
+          </p>
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-2 text-primary-container">
+              <span class="material-symbols-outlined text-[16px] font-bold"
+                >check</span
+              >
+              <span class="font-label-sm text-label-sm text-on-surface"
+                >Nutrition</span
+              >
+            </div>
+            <div class="flex items-center gap-2 text-primary-container">
+              <span class="material-symbols-outlined text-[16px] font-bold"
+                >check</span
+              >
+              <span class="font-label-sm text-label-sm text-on-surface"
+                >Movement</span
+              >
+            </div>
+            <div class="flex items-center gap-2 text-primary-container">
+              <span class="material-symbols-outlined text-[16px] font-bold"
+                >check</span
+              >
+              <span class="font-label-sm text-label-sm text-on-surface"
+                >Hydration</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Trust Strip -->
+    <section
+      class="py-12 border-y border-surface-variant/50 bg-surface-container-lowest"
+    >
+      <div
+        class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-center items-center gap-6 reveal-up active"
+      >
+        <div class="flex -space-x-3">
+          <img
+            class="w-10 h-10 rounded-full border-2 border-white object-cover"
+            data-alt="Portrait of a smiling woman"
+            src="images/trusted-people.jpg"
+          />
+          <div
+            class="w-10 h-10 rounded-full border-2 border-white bg-surface-variant flex items-center justify-center text-xs font-bold"
+          >
+            +
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="flex text-amber-400">
+            <span
+              class="material-symbols-outlined text-[20px]"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >star</span
+            >
+            <span
+              class="material-symbols-outlined text-[20px]"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >star</span
+            >
+            <span
+              class="material-symbols-outlined text-[20px]"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >star</span
+            >
+            <span
+              class="material-symbols-outlined text-[20px]"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >star</span
+            >
+            <span
+              class="material-symbols-outlined text-[20px]"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >star</span
+            >
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant">
+            Trusted by 12,000+ people
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Benefits Section -->
+    <section
+      class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto"
+      id="benefits"
+    >
+      <div class="text-center mb-16 reveal-up active">
+        <h2
+          class="font-headline-lg text-headline-lg md:text-5xl text-on-background mb-4"
+        >
+          Everything you need to stay on track
+        </h2>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+        >
+          A complete system designed to build lasting habits without the stress.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl ambient-shadow hover-lift reveal-up active"
+        >
+          <img
+            alt="Personalized Guidance"
+            class="w-16 h-16 mb-6 rounded-2xl shadow-sm"
+            src="images/track-01.jpg"
+          />
+          <h3 class="font-headline-md text-headline-md text-on-background mb-3">
+            Personalized Guidance
+          </h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Plans adapted to your unique lifestyle and goals.
+          </p>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl ambient-shadow hover-lift reveal-up stagger-1 active"
+        >
+          <img
+            alt="Simple Nutrition"
+            class="w-16 h-16 mb-6 rounded-2xl shadow-sm"
+            src="images/track-02.jpg"
+          />
+          <h3 class="font-headline-md text-headline-md text-on-background mb-3">
+            Simple Nutrition
+          </h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Easy, delicious meals without strict calorie counting.
+          </p>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl ambient-shadow hover-lift reveal-up stagger-2 active"
+        >
+          <img
+            alt="Daily Movement"
+            class="w-16 h-16 mb-6 rounded-2xl shadow-sm"
+            src="images/track-03.jpg"
+          />
+          <h3 class="font-headline-md text-headline-md text-on-background mb-3">
+            Daily Movement
+          </h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Effective exercises you can do anywhere, anytime.
+          </p>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl ambient-shadow hover-lift reveal-up stagger-3 active"
+        >
+          <img
+            alt="Progress Tracking"
+            class="w-16 h-16 mb-6 rounded-2xl shadow-sm"
+            src="images/track-04.jpg"
+          />
+          <h3 class="font-headline-md text-headline-md text-on-background mb-3">
+            Progress Tracking
+          </h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Visualize your success and stay motivated daily.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- How It Works Section -->
+    <section
+      class="py-section-gap-lg bg-surface-container-low"
+      id="how-it-works"
+    >
+      <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="text-center mb-16 reveal-up active">
+          <h2
+            class="font-headline-lg text-headline-lg md:text-5xl text-on-background mb-4"
+          >
+            How It Works
+          </h2>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+          >
+            Three simple steps to a healthier you.
+          </p>
+        </div>
+        <div
+          class="relative grid grid-cols-1 md:grid-cols-3 gap-12 text-center"
+        >
+          <div
+            class="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-surface-variant -z-10"
+          ></div>
+          <div class="flex flex-col items-center reveal-up active">
+            <div
+              class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm mb-6 relative"
+            >
+              <span
+                class="material-symbols-outlined text-4xl text-primary-container"
+                >assignment</span
+              >
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm"
+              >
+                1
+              </div>
+            </div>
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-3"
+            >
+              Take the Assessment
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Tell us about your lifestyle, goals, and preferences.
+            </p>
+          </div>
+          <div class="flex flex-col items-center reveal-up stagger-1 active">
+            <div
+              class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm mb-6 relative"
+            >
+              <span
+                class="material-symbols-outlined text-4xl text-primary-container"
+                >tune</span
+              >
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm"
+              >
+                2
+              </div>
+            </div>
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-3"
+            >
+              Get Your Plan
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Receive a customized 30-day roadmap tailored just for you.
+            </p>
+          </div>
+          <div class="flex flex-col items-center reveal-up stagger-2 active">
+            <div
+              class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm mb-6 relative"
+            >
+              <span
+                class="material-symbols-outlined text-4xl text-primary-container"
+                >rocket_launch</span
+              >
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm"
+              >
+                3
+              </div>
+            </div>
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-3"
+            >
+              Start Your Journey
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Follow daily tasks, track progress, and see results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 30-Day Guarantee -->
+    <section
+      class="py-16 flex justify-center items-center bg-surface-container-lowest reveal-up active"
+    >
+      <div
+        class="inline-flex flex-col items-center justify-center p-8 rounded-full border-4 border-primary-container bg-surface-container-low text-center"
+      >
+        <span class="material-symbols-outlined text-4xl text-primary mb-2"
+          >verified_user</span
+        >
+        <span
+          class="font-label-caps text-label-caps font-bold text-on-background tracking-widest max-w-[150px] leading-tight"
+          >30 DAYS<br />SATISFACTION<br />GUARANTEE</span
+        >
+      </div>
+    </section>
+    <!-- Before/After Section -->
+    <section
+      class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto"
+      id="results"
+    >
+      <div class="text-center mb-16 reveal-up active">
+        <h2
+          class="font-headline-lg text-headline-lg md:text-5xl text-on-background mb-4"
+        >
+          See the Journey
+        </h2>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+        >
+          Real results from people who committed to 30 days.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Sarah -->
+        <div
+          class="bg-surface-container-lowest rounded-3xl overflow-hidden ambient-shadow hover-lift reveal-up active"
+        >
+          <div class="relative w-full aspect-square flex">
+            <div
+              class="comparison-container"
+              data-initial="50"
+              style="--slider-position: 50%"
+            >
+              <img
+                class="before-image"
+                alt="Sarah Before"
+                src="images/card-01-left.jpg"
+              />
+              <div class="after-image-wrapper">
+                <img
+                  class="after-image"
+                  alt="Sarah After"
+                  src="images/card-01-right.jpg"
+                />
+              </div>
+              <div class="divider" aria-hidden="true"></div>
+              <button
+                class="handle"
+                role="slider"
+                aria-label="Before and after comparison"
+                aria-valuemin="5"
+                aria-valuemax="95"
+                aria-valuenow="50"
+                tabindex="0"
+              >
+                <span class="material-symbols-outlined">compare_arrows</span>
+              </button>
+              <div class="labels">
+                <div class="label before">Before</div>
+                <div class="label after">After</div>
+              </div>
+              <div class="hint">Drag to compare</div>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-1"
+            >
+              Sarah, 32
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              "More energy, better sleep, and finally feeling like myself
+              again."
+            </p>
+          </div>
+        </div>
+        <!-- Michael -->
+        <div
+          class="bg-surface-container-lowest rounded-3xl overflow-hidden ambient-shadow hover-lift reveal-up stagger-1 active"
+        >
+          <div class="relative w-full aspect-square flex">
+            <div
+              class="comparison-container"
+              data-initial="50"
+              style="--slider-position: 50%"
+            >
+              <img
+                class="before-image"
+                alt="Michael Before"
+                src="images/card-02-left.jpg"
+              />
+              <div class="after-image-wrapper">
+                <img
+                  class="after-image"
+                  alt="Michael After"
+                  src="images/card-02-right.jpg"
+                />
+              </div>
+              <div class="divider" aria-hidden="true"></div>
+              <button
+                class="handle"
+                role="slider"
+                aria-label="Before and after comparison"
+                aria-valuemin="5"
+                aria-valuemax="95"
+                aria-valuenow="50"
+                tabindex="0"
+              >
+                <span class="material-symbols-outlined">compare_arrows</span>
+              </button>
+              <div class="labels">
+                <div class="label before">Before</div>
+                <div class="label after">After</div>
+              </div>
+              <div class="hint">Drag to compare</div>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-1"
+            >
+              Michael, 40
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              "Lost 12 lbs and built a morning routine I actually stick to."
+            </p>
+          </div>
+        </div>
+        <!-- Elena -->
+        <div
+          class="bg-surface-container-lowest rounded-3xl overflow-hidden ambient-shadow hover-lift reveal-up stagger-2 active"
+        >
+          <div class="relative w-full aspect-square flex">
+            <div
+              class="comparison-container"
+              data-initial="50"
+              style="--slider-position: 50%"
+            >
+              <img
+                class="before-image"
+                alt="Elena Before"
+                src="images/card-03-left.jpg"
+              />
+              <div class="after-image-wrapper">
+                <img
+                  class="after-image"
+                  alt="Elena After"
+                  src="images/card-03-right.jpg"
+                />
+              </div>
+              <div class="divider" aria-hidden="true"></div>
+              <button
+                class="handle"
+                role="slider"
+                aria-label="Before and after comparison"
+                aria-valuemin="5"
+                aria-valuemax="95"
+                aria-valuenow="50"
+                tabindex="0"
+              >
+                <span class="material-symbols-outlined">compare_arrows</span>
+              </button>
+              <div class="labels">
+                <div class="label before">Before</div>
+                <div class="label after">After</div>
+              </div>
+              <div class="hint">Drag to compare</div>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3
+              class="font-headline-md text-headline-md text-on-background mb-1"
+            >
+              Elena, 28
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              "The simple nutrition approach completely changed my relationship
+              with food."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Progress Section -->
+    <section class="py-section-gap-lg bg-surface-container-lowest">
+      <div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
+        <div
+          class="bg-white p-8 md:p-12 rounded-[2rem] ambient-shadow border border-surface-variant/50 reveal-up active"
+        >
+          <div
+            class="flex flex-col md:flex-row items-center justify-between gap-8 mb-10"
+          >
+            <div>
+              <h2
+                class="font-headline-md text-headline-md md:text-3xl text-on-background mb-2"
+              >
+                Your progress, made simple
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Track what matters without the clutter.
+              </p>
+            </div>
+            <div
+              class="w-24 h-24 rounded-full border-8 border-surface-container flex items-center justify-center relative"
+            >
+              <svg
+                class="absolute top-0 left-0 w-full h-full -rotate-90"
+                viewBox="0 0 100 100"
+              >
+                <circle
+                  class="transition-all duration-1000 ease-out"
+                  cx="50"
+                  cy="50"
+                  fill="none"
+                  r="46"
+                  stroke="#10b981"
+                  stroke-dasharray="289"
+                  stroke-dashoffset="40"
+                  stroke-width="8"
+                ></circle>
+              </svg>
+              <span class="font-headline-md font-bold text-on-background"
+                >86%</span
+              >
+            </div>
+          </div>
+          <div class="space-y-6">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="font-label-sm font-semibold text-on-surface"
+                  >Nutrition</span
+                >
+                <span class="font-label-sm text-on-surface-variant">86%</span>
+              </div>
+              <div
+                class="h-3 w-full bg-surface-container rounded-full overflow-hidden"
+              >
+                <div
+                  class="h-full bg-primary-container rounded-full w-[86%]"
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="font-label-sm font-semibold text-on-surface"
+                  >Movement</span
+                >
+                <span class="font-label-sm text-on-surface-variant">72%</span>
+              </div>
+              <div
+                class="h-3 w-full bg-surface-container rounded-full overflow-hidden"
+              >
+                <div
+                  class="h-full bg-primary-container rounded-full w-[72%]"
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="font-label-sm font-semibold text-on-surface"
+                  >Habits</span
+                >
+                <span class="font-label-sm text-on-surface-variant">91%</span>
+              </div>
+              <div
+                class="h-3 w-full bg-surface-container rounded-full overflow-hidden"
+              >
+                <div
+                  class="h-full bg-primary-container rounded-full w-[91%]"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Reviews Section -->
+    <section
+      class="py-section-gap-lg bg-surface-container-low px-margin-mobile md:px-margin-desktop"
+      id="reviews"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 reveal-up active">
+          <h2
+            class="font-headline-lg text-headline-lg md:text-5xl text-on-background mb-4"
+          >
+            Loved by our community
+          </h2>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+          >
+            See what others are saying about their FitAura journey.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm reveal-up active"
+          >
+            <div class="flex text-amber-400 mb-4">
+              <span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              >
+            </div>
+            <p class="font-body-md text-body-md text-on-surface mb-6">
+              "Finally, a program that doesn't feel like a punishment. The daily
+              goals are so achievable, and the progress tracking keeps me
+              hooked."
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white font-bold"
+              >
+                P
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  Priya, 34
+                </p>
+                <p class="text-xs text-on-surface-variant">Completed 30 Days</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm reveal-up stagger-1 active"
+          >
+            <div class="flex text-amber-400 mb-4">
+              <span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              >
+            </div>
+            <p class="font-body-md text-body-md text-on-surface mb-6">
+              "The nutrition guides are fantastic. Simple ingredients, easy
+              prep, and I never feel hungry. Lost 8 lbs so far!"
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white font-bold"
+              >
+                D
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  David, 42
+                </p>
+                <p class="text-xs text-on-surface-variant">Day 22</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm reveal-up stagger-2 active"
+          >
+            <div class="flex text-amber-400 mb-4">
+              <span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              >
+            </div>
+            <p class="font-body-md text-body-md text-on-surface mb-6">
+              "I love the clean, intuitive design of the dashboard. It makes
+              checking off my daily habits a joy."
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white font-bold"
+              >
+                S
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  Sophia, 29
+                </p>
+                <p class="text-xs text-on-surface-variant">Completed 30 Days</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm reveal-up stagger-3 active"
+          >
+            <div class="flex text-amber-400 mb-4">
+              <span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star</span
+              ><span
+                class="material-symbols-outlined text-[18px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >star_half</span
+              >
+            </div>
+            <p class="font-body-md text-body-md text-on-surface mb-6">
+              "Highly recommended for busy professionals. The workouts fit
+              perfectly into my lunch break."
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface font-bold"
+              >
+                M
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  Marcus, 38
+                </p>
+                <p class="text-xs text-on-surface-variant">Day 15</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Pricing Section -->
+    <section
+      class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto"
+      id="pricing"
+    >
+      <div class="text-center mb-16 reveal-up active">
+        <h2
+          class="font-headline-lg text-headline-lg md:text-5xl text-on-background mb-4"
+        >
+          Simple, transparent pricing
+        </h2>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+        >
+          Choose the plan that fits your goals.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <!-- Starter -->
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl border border-surface-variant/50 ambient-shadow reveal-up active"
+        >
+          <h3 class="font-headline-md font-bold text-on-background mb-2">
+            Starter
+          </h3>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-4xl font-bold text-on-background">₹999</span>
+            <span class="text-on-surface-variant">30-day program</span>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Basic 30-day plan</span>
+            </li>
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Standard nutrition guide</span>
+            </li>
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Progress dashboard</span>
+            </li>
+          </ul>
+          <button
+            class="w-full py-3 rounded-full border border-primary text-primary font-semibold hover:bg-primary/5 transition-colors btn-spring"
+          >
+            Get Started
+          </button>
+        </div>
+        <!-- Complete -->
+        <div
+          class="bg-primary text-white p-8 rounded-3xl ambient-shadow relative md:-mt-4 md:-mb-4 z-10 reveal-up stagger-1 active"
+        >
+          <div
+            class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-container text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm"
+          >
+            Most Popular
+          </div>
+          <h3 class="font-headline-md font-bold mb-2">Complete</h3>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-5xl font-bold">₹1,999</span>
+            <span class="text-white/80">30-day program</span>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Personalized 30-day plan</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Custom meal recipes</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Advanced tracking metrics</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Priority email support</span>
+            </li>
+          </ul>
+          <button
+            class="w-full py-4 rounded-full bg-white text-primary font-bold hover:bg-surface-container-lowest transition-colors btn-spring"
+          >
+            Start Complete Plan
+          </button>
+        </div>
+        <!-- Premium -->
+        <div
+          class="bg-surface-container-lowest p-8 rounded-3xl border border-surface-variant/50 ambient-shadow reveal-up stagger-2 active"
+        >
+          <h3 class="font-headline-md font-bold text-on-background mb-2">
+            Premium
+          </h3>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-4xl font-bold text-on-background">₹3,499</span>
+            <span class="text-on-surface-variant">30-day program</span>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Everything in Complete</span>
+            </li>
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">Weekly 1-on-1 coaching call</span>
+            </li>
+            <li class="flex items-start gap-3 text-on-surface">
+              <span
+                class="material-symbols-outlined text-primary-container text-[20px]"
+                >check_circle</span
+              >
+              <span class="">24/7 WhatsApp support</span>
+            </li>
+          </ul>
+          <button
+            class="w-full py-3 rounded-full border border-primary text-primary font-semibold hover:bg-primary/5 transition-colors btn-spring"
+          >
+            Get Premium
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Main CTA -->
+    <section class="py-24 text-center px-margin-mobile reveal-up active">
+      <h2
+        class="font-display-hero text-4xl md:text-6xl text-on-background mb-8 leading-tight max-w-3xl mx-auto"
+      >
+        Your 30-day journey starts today.
+      </h2>
+      <button
+        class="bg-primary-container text-white px-10 py-5 rounded-full font-label-sm text-lg font-semibold btn-spring inline-flex items-center gap-2 hover:opacity-90 shadow-lg scroll-to-pricing"
+      >
+        Start Now
+        <span class="material-symbols-outlined">arrow_forward</span>
+      </button>
+    </section>
+    <!-- FAQ Section -->
+    <section
+      class="py-section-gap-lg max-w-3xl mx-auto px-margin-mobile reveal-up active"
+    >
+      <div class="text-center mb-12">
+        <h2 class="font-headline-lg text-3xl md:text-4xl text-on-background">
+          Frequently Asked Questions
+        </h2>
+      </div>
+      <div class="space-y-4">
+        <!-- Q1 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">Do I need any special equipment?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            No, all our movement plans are designed to be done with bodyweight
+            or basic household items. You can exercise anywhere.
+          </p>
+        </details>
+        <!-- Q2 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">What if I have dietary restrictions?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            Your initial assessment covers allergies and preferences (vegan,
+            gluten-free, etc.), and we tailor your nutrition plan accordingly.
+          </p>
+        </details>
+        <!-- Q3 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">Can I cancel anytime?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            The FitAura program is structured as a 30-day journey. Refund
+            eligibility follows the program's stated refund policy.
+          </p>
+        </details>
+        <!-- Q4 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">How does the 30-day guarantee work?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            If you complete the 30 days, track your progress, and aren't
+            satisfied with the results, reach out to us for a full refund.
+          </p>
+        </details>
+        <!-- Q5 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">Is there an app?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            FitAura is currently a web-based platform fully optimized for mobile
+            devices, working just like a native app on your phone.
+          </p>
+        </details>
+        <!-- Q6 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">How much time per day does this take?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            Our programs are built for busy lives. Expect to spend about 20-30
+            minutes a day on movement and habit tracking.
+          </p>
+        </details>
+        <!-- Q7 -->
+        <details
+          class="group bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-surface-variant/30 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer"
+        >
+          <summary
+            class="flex justify-between items-center font-headline-md text-lg text-on-background"
+          >
+            <span class="">Do I need to buy expensive supplements?</span>
+            <span
+              class="material-symbols-outlined group-open:-rotate-180 transition-transform"
+              >expand_more</span
+            >
+          </summary>
+          <p class="mt-4 text-on-surface-variant font-body-md">
+            Not at all. We focus on whole foods and sustainable habits.
+            Supplements are strictly optional.
+          </p>
+        </details>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section
+      id="contact"
+      class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-5xl mx-auto reveal-up active"
+    >
+      <div
+        class="bg-surface-container-low rounded-[2rem] p-8 md:p-12 flex flex-col md:flex-row gap-12"
+      >
+        <div class="w-full md:w-1/2">
+          <h2
+            class="font-headline-lg text-3xl md:text-4xl text-on-background mb-4"
+          >
+            Get in touch
+          </h2>
+          <p class="font-body-md text-on-surface-variant mb-8">
+            Have questions before you start? Our team is here to help you make
+            the right choice.
+          </p>
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm"
+              >
+                <span class="material-symbols-outlined text-primary-container"
+                  >mail</span
+                >
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  Email Support
+                </p>
+                <p class="text-on-surface-variant text-sm">hello@fitaura.co</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm"
+              >
+                <span class="material-symbols-outlined text-primary-container"
+                  >chat</span
+                >
+              </div>
+              <div>
+                <p class="font-label-sm font-semibold text-on-background">
+                  WhatsApp
+                </p>
+                <p class="text-on-surface-variant text-sm">+91 98765 43210</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2 bg-white p-8 rounded-3xl shadow-sm">
+          <form class="space-y-4">
+            <div>
+              <label
+                class="block font-label-sm text-sm font-medium text-on-surface mb-1"
+                >Name</label
+              >
+              <input
+                class="w-full border-surface-variant rounded-lg px-4 py-2 focus:ring-primary focus:border-primary"
+                placeholder="Your name"
+                type="text"
+              />
+            </div>
+            <div>
+              <label
+                class="block font-label-sm text-sm font-medium text-on-surface mb-1"
+                >Email</label
+              >
+              <input
+                class="w-full border-surface-variant rounded-lg px-4 py-2 focus:ring-primary focus:border-primary"
+                placeholder="your@email.com"
+                type="email"
+              />
+            </div>
+            <div>
+              <label
+                class="block font-label-sm text-sm font-medium text-on-surface mb-1"
+                >Message</label
+              >
+              <textarea
+                class="w-full border-surface-variant rounded-lg px-4 py-2 focus:ring-primary focus:border-primary"
+                placeholder="How can we help?"
+                rows="4"
+              ></textarea>
+            </div>
+            <button
+              class="w-full bg-primary text-white py-3 rounded-xl font-semibold btn-spring mt-2 hover:bg-primary/90"
+              type="submit"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Social Media -->
+    <section class="py-8 flex justify-center gap-4 reveal-up active">
+      <a
+        class="w-10 h-10 rounded-full bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors"
+        href="#"
+        aria-label="Instagram"
+        title="Instagram"
+      >
+        <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+      </a>
+      <a
+        class="w-10 h-10 rounded-full bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors"
+        href="#"
+        aria-label="Facebook"
+        title="Facebook"
+      >
+        <span class="material-symbols-outlined text-[20px]">public</span>
+      </a>
+      <a
+        class="w-10 h-10 rounded-full bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors"
+        href="#"
+        aria-label="YouTube"
+        title="YouTube"
+      >
+        <span class="material-symbols-outlined text-[20px]">play_arrow</span>
+      </a>
+      <a
+        class="w-10 h-10 rounded-full bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors"
+        href="#"
+        aria-label="LinkedIn"
+        title="LinkedIn"
+      >
+        <span class="material-symbols-outlined text-[20px]">business</span>
+      </a>
+    </section>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-lowest dark:bg-surface-dim mt-section-gap-lg full-width"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap-sm max-w-7xl mx-auto"
+      >
+        <div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+          <span
+            class="font-headline-md text-headline-md font-extrabold text-on-surface dark:text-on-surface"
+            >FitAura</span
+          >
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Simple guidance for healthier habits, one day at a time.
+          </p>
+          <p
+            class="font-label-caps text-label-caps text-on-surface-variant mt-4"
+          >
+            © 2026 FitAura. All rights reserved.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span
+            class="font-label-caps text-label-caps font-bold text-on-surface"
+            >Explore</span
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#how-it-works"
+            >How It Works</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#benefits"
+            >Benefits</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#results"
+            >Results</a
+          >
+        </div>
+        <div class="flex flex-col gap-3">
+          <span
+            class="font-label-caps text-label-caps font-bold text-on-surface"
+            >Company</span
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#reviews"
+            >Reviews</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#pricing"
+            >Pricing</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#contact"
+            >Contact Us</a
+          >
+        </div>
+        <div class="flex flex-col gap-3">
+          <span
+            class="font-label-caps text-label-caps font-bold text-on-surface"
+            >Legal</span
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#"
+            >Privacy Policy</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors"
+            href="#"
+            >Terms of Service</a
+          >
+        </div>
+      </div>
+    </footer>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
